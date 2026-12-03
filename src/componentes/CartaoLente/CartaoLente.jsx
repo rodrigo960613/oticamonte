@@ -1,6 +1,5 @@
 import Icone from '../Icone/Icone'
 import Botao from '../Botao/Botao'
-import IconeAmpliar from '../IconeAmpliar/IconeAmpliar'
 import { useFotoAmpliada } from '../../contexto/ContextoFotoAmpliada'
 import './CartaoLente.css'
 
@@ -17,7 +16,6 @@ export default function CartaoLente({ lente }) {
           onClick={(e) => abrirFoto([{ foto: lente.imagem, textoAlt: lente.textoAlt }], 0, e.currentTarget)}
         >
           <img src={lente.imagem} alt={lente.textoAlt} loading="lazy" />
-          <IconeAmpliar />
         </button>
       </div>
       <small>{lente.marca}</small>
