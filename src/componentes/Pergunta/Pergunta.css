@@ -1,0 +1,17 @@
+/* Estilos do componente Pergunta */
+.pergunta{border-bottom:1px solid var(--linha)}
+.pergunta h3{font-size:1rem;line-height:1.3}
+.pergunta-botao{all:unset;box-sizing:border-box;width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.15rem 0;cursor:pointer;font:700 clamp(1.04rem,1.76vw,1.32rem)/1.2 var(--fonte-titulo);color:var(--tinta);transition:color 3s var(--suavizar)}
+.pergunta-botao:hover{color:var(--dourado-escuro)}
+.pergunta-botao:focus-visible{outline:3px solid var(--dourado);outline-offset:2px}
+.indicador{flex:none;position:relative;width:34px;height:34px;border:1.5px solid var(--tinta);transition:background-color 3s var(--suavizar),border-color 3s var(--suavizar)}
+.indicador::before,.indicador::after{content:"";position:absolute;left:8px;right:8px;top:14.5px;height:2px;background:var(--tinta);transition:transform 3s var(--suavizar)}
+.indicador::after{transform:rotate(90deg)}
+.pergunta.aberto .indicador{background:var(--dourado);border-color:var(--dourado)}
+.pergunta.aberto .indicador::after{transform:rotate(0)}
+.pergunta-resposta{display:grid;grid-template-rows:0fr;transition:grid-template-rows 1.53s var(--suavizar)}
+.pergunta.aberto .pergunta-resposta{grid-template-rows:1fr}
+.pergunta-resposta>div{overflow:hidden;min-height:0}
+.pergunta-resposta p{padding:0 3rem 1.3rem 0;color:var(--cinza);max-width:60ch;opacity:0;transition:opacity 3s var(--suavizar)}
+.pergunta.aberto .pergunta-resposta p{opacity:1}
+.indicador{border-radius:50%}

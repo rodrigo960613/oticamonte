@@ -1,0 +1,4 @@
+/* Estilos do componente CabecalhoSecao */
+.traco-dourado{display:block;width:56px;height:3px;background:var(--dourado);margin-bottom:.6rem}
+.cabecalho{display:flex;flex-direction:column;gap:.5rem;margin-bottom:1rem;align-items:flex-start}
+.cabecalho p{color:var(--cinza);max-width:56ch}

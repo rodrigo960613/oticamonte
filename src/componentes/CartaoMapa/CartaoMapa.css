@@ -1,0 +1,25 @@
+/* Estilos do componente CartaoMapa */
+.mapa{position:relative;display:block;min-height:390px;overflow:hidden;border:1.5px solid var(--dourado);color:var(--tinta);isolation:isolate;transition:box-shadow 1.7s var(--suavizar)}
+.mapa:hover{box-shadow:0 26px 44px -30px rgba(31,42,60,.55)}
+.mapa-fundo{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.alfinete{transition:transform 1.87s var(--suavizar)}
+.mapa:hover .alfinete{transform:translateY(-7px)}
+.etiqueta-endereco{position:absolute;top:14px;left:14px;max-width:calc(100% - 28px);display:flex;gap:.8rem;align-items:center;background:#fff;border:1px solid var(--linha);padding:.7rem 1.1rem .7rem .8rem;box-shadow:0 14px 30px -16px rgba(31,42,60,.5)}
+.etiqueta-endereco b{display:block;font:700 .98rem var(--fonte-texto);line-height:1.25}
+.etiqueta-endereco small{display:block;color:var(--cinza);font-size:.86rem}
+.icone-endereco{flex:none;width:42px;height:42px;border-radius:50%;background:var(--dourado);color:var(--sobre-dourado);display:grid;place-items:center}
+.icone-endereco svg{width:20px;height:20px}
+.mapa-aviso{position:absolute;right:14px;bottom:14px;z-index:2;background:rgba(255,255,255,.92);border-radius:999px;padding:.4rem .8rem;font:600 .78rem var(--fonte-texto);color:var(--cinza)}
+.mapa-botao{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:.7rem;background:var(--tinta);color:#fff;padding:.85rem 1.3rem;font:700 .95rem var(--fonte-texto);transition:background-color var(--duracao-hover) var(--suavizar-hover),transform var(--duracao-hover) var(--suavizar-hover)}
+.mapa-botao svg{width:18px;height:18px;transition:transform var(--duracao-hover) var(--suavizar-hover)}
+.mapa:hover .mapa-botao{background:#2c3a52}
+.mapa:hover .mapa-botao svg{transform:translateX(4px)}
+.mapa-tela-cheia{position:absolute;right:14px;bottom:14px;width:46px;height:46px;background:#fff;color:var(--tinta);display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(31,42,60,.45);transition:transform 3s var(--suavizar)}
+.mapa-tela-cheia svg{width:20px;height:20px}
+.mapa:hover .mapa-tela-cheia{transform:scale(1.06)}
+.mapa{border-radius:30px}
+.etiqueta-endereco{border-radius:20px}
+.mapa-botao{border-radius:999px}
+.mapa-tela-cheia{border-radius:50%}
+@media(max-width:900px){.mapa{min-height:340px}}
+@media(max-width:480px){.mapa{min-height:320px}.mapa-botao{padding:.75rem 1.1rem}.mapa-tela-cheia{width:42px;height:42px}.etiqueta-endereco b{font-size:.9rem}}

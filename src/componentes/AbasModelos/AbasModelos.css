@@ -1,0 +1,8 @@
+/* Estilos do componente AbasModelos */
+.abas{display:flex;gap:clamp(1.2rem,3vw,2.4rem);margin-bottom:1.6rem;border-bottom:1px solid var(--linha)}
+.aba{min-height:44px;border:0;background:transparent;color:var(--cinza);font:700 clamp(1.2rem,2.4vw,1.6rem)/1 var(--fonte-titulo);padding:.3rem 0 .85rem;cursor:pointer;position:relative;transition:color var(--duracao-hover) var(--suavizar-hover)}
+.aba::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--dourado);transform:scaleX(0);transform-origin:left;transition:transform var(--duracao-hover) var(--suavizar-hover)}
+.aba:hover{color:var(--tinta)}
+.aba[aria-selected="true"]{color:var(--tinta)}
+.aba[aria-selected="true"]::after{transform:scaleX(1)}
+.aba{border-radius:0}

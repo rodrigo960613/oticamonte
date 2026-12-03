@@ -1,0 +1,4 @@
+/* Estilos do componente FaixaLojaCentro */
+.loja-centro{margin-top:clamp(.8rem,1.6vw,1.2rem);display:flex;flex-wrap:wrap;gap:.9rem 1.6rem;align-items:center;justify-content:space-between;border:1.5px solid var(--dourado);padding:1.1rem 1.4rem;background:var(--creme)}
+.loja-centro p{max-width:none}
+.loja-centro{border-radius:26px}

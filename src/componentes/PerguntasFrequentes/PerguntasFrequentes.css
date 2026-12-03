@@ -1,0 +1,6 @@
+/* Estilos do componente PerguntasFrequentes */
+.perguntas{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(1.4rem,4.5vw,4rem);align-items:start}
+.perguntas-cabecalho{display:flex;flex-direction:column;gap:1rem;align-items:flex-start;position:sticky;top:calc(var(--altura-menu) + 24px)}
+.perguntas-cabecalho p{color:var(--cinza)}
+.perguntas-lista{border-top:3px solid var(--tinta);min-width:0}
+@media(max-width:860px){.perguntas{grid-template-columns:1fr}.perguntas-cabecalho{position:static}}

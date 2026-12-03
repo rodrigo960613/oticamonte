@@ -1,0 +1,11 @@
+/* Estilos do componente CartaoInformacoes */
+.informacoes{background:#fff;border:1px solid var(--linha);border-top:4px solid var(--dourado);padding:clamp(1.3rem,2.8vw,2.2rem);display:flex;flex-direction:column;justify-content:center;gap:1.2rem;min-width:0}
+.linha-info{display:flex;gap:1rem;align-items:center;min-width:0;padding:.4rem .6rem;margin:-.4rem -.6rem;transition:background-color 3s var(--suavizar)}
+a.linha-info:hover,a.linha-info:focus-visible{background:var(--creme)}
+.icone-info{flex:none;width:50px;height:50px;border-radius:50%;border:1.5px solid var(--dourado);display:grid;place-items:center;color:var(--dourado-escuro);transition:background-color 3s var(--suavizar),color 3s var(--suavizar)}
+.linha-info:hover .icone-info{background:var(--dourado);color:var(--sobre-dourado)}
+.icone-info svg{width:22px;height:22px}
+.rotulo{display:block;font:700 .72rem var(--fonte-texto);letter-spacing:.16em;text-transform:uppercase;color:var(--dourado-escuro);margin-bottom:.15rem}
+.valor{display:block;font-size:1.06rem;line-height:1.5;overflow-wrap:anywhere}
+.informacoes{border:1.5px solid var(--dourado);border-radius:30px}
+@media(max-width:480px){.icone-info{width:44px;height:44px}.valor{font-size:1rem}}

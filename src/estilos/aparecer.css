@@ -1,0 +1,3 @@
+/* Animação de aparecer ao rolar a página */
+.js .revelar{opacity:0;transform:translateY(22px);transition:opacity .9s var(--suavizar),transform .9s var(--suavizar)!important}
+.js .revelar.visivel{opacity:1;transform:none}

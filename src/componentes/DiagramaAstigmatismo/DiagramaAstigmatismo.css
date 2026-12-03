@@ -1,0 +1,8 @@
+/* Estilos do componente DiagramaAstigmatismo */
+.como-funciona{margin-top:clamp(1.2rem,2.4vw,1.9rem);display:grid;grid-template-columns:auto 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;border-block:1px solid var(--linha);padding-block:1rem}
+.como-funciona svg{width:min(260px,40vw);height:auto}
+.como-funciona svg text{fill:#5A6479}
+.como-funciona h3{margin-bottom:.6rem}
+.como-funciona p{color:var(--cinza)}
+.como-funciona{border-radius:0}
+@media(max-width:760px){.como-funciona{grid-template-columns:1fr}.como-funciona svg{width:min(240px,100%)}}

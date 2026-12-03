@@ -1,0 +1,16 @@
+/* Estilos do componente Botao */
+.botao{display:inline-flex;align-items:center;gap:.65rem;min-height:50px;padding:.75rem 1.5rem;border-radius:3px;font:700 .98rem var(--fonte-texto);border:1.5px solid transparent;cursor:pointer;transition:background-color var(--duracao-hover) var(--suavizar-hover),color var(--duracao-hover) var(--suavizar-hover),border-color var(--duracao-hover) var(--suavizar-hover),box-shadow var(--duracao-hover) var(--suavizar-hover),transform var(--duracao-hover) var(--suavizar-hover)}
+.botao{position:relative;overflow:hidden;isolation:isolate}
+.botao::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;transform:scaleX(0);transform-origin:left;transition:transform var(--duracao-hover) var(--suavizar-hover)}
+.botao:hover::before{transform:scaleX(1)}
+.botao-dourado::before{background:#F4CB42}
+.botao-contorno::before{background:var(--tinta)}
+.botao svg{width:20px;height:20px;flex:none}
+.botao-dourado{background:var(--dourado);color:var(--sobre-dourado)}
+.botao-dourado:hover{box-shadow:0 14px 28px -14px rgba(143,108,0,.8);transform:translateY(-1px)}
+.botao-contorno{border-color:var(--tinta);color:var(--tinta);background:transparent}
+.botao-contorno:hover{color:#fff;transform:translateY(-1px)}
+.botao-pequeno{min-height:44px;padding:.5rem 1.1rem;font-size:.92rem}
+.botao{border-radius:999px}
+.linha-botoes{display:flex;flex-wrap:wrap;gap:.8rem}
+@media(max-width:480px){.linha-botoes .botao{flex:1 1 auto;justify-content:center}}

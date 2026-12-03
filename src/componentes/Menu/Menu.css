@@ -1,0 +1,33 @@
+/* Estilos do componente Menu */
+.menu{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:#fff;border-bottom:1px solid var(--linha)}
+.menu .container{display:flex;align-items:center;justify-content:space-between;gap:1.4rem;min-height:var(--altura-menu)}
+.marca{display:flex;align-items:center;gap:.75rem;font:800 1.3rem/1 var(--fonte-titulo);letter-spacing:-.03em;white-space:nowrap}
+.marca svg{width:66px;height:auto;flex:none}
+.menu ul{display:flex;gap:clamp(.9rem,1.8vw,1.8rem);list-style:none;margin:0;padding:0;font:600 .88rem var(--fonte-texto);letter-spacing:.02em}
+.menu ul a:not(.botao){position:relative;padding:.5rem 0;color:transparent;background:linear-gradient(90deg,var(--dourado-escuro) 0 50%,var(--tinta) 50% 100%);background-size:200% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;transition:background-position var(--duracao-hover) var(--suavizar-hover)}
+.menu ul a:not(.botao):hover,.menu ul a[aria-current="true"]{background-position:0 0}
+.menu ul a:not(.botao)::after{content:"";position:absolute;left:0;right:0;bottom:.15rem;height:2px;background:var(--dourado);transform:scaleX(0);transform-origin:left;transition:transform var(--duracao-hover) var(--suavizar-hover)}
+.menu ul a:not(.botao):hover::after,.menu ul a[aria-current="true"]::after{transform:scaleX(1)}
+.menu-direita{display:flex;align-items:center;gap:.6rem}
+.hamburguer{display:none;width:48px;height:48px;border:1.5px solid var(--tinta);border-radius:3px;background:transparent;cursor:pointer;position:relative;padding:0;transition:background-color 1.8s var(--suavizar-hover)}
+.hamburguer span{position:absolute;left:12px;right:12px;height:2px;background:var(--tinta);transition:transform 2s var(--suavizar-hover),opacity 1.4s var(--suavizar-hover),top 2s var(--suavizar-hover)}
+.hamburguer span:nth-child(1){top:16px}.hamburguer span:nth-child(2){top:22px}.hamburguer span:nth-child(3){top:28px}
+.menu.aberto .hamburguer span:nth-child(1){top:22px;transform:rotate(45deg)}
+.menu.aberto .hamburguer span:nth-child(2){opacity:0}
+.menu.aberto .hamburguer span:nth-child(3){top:22px;transform:rotate(-45deg)}
+.hamburguer:hover{background:var(--creme)}
+.so-celular{display:none}
+@media(max-width:1120px){
+  .hamburguer{display:block}
+  .menu ul{position:fixed;left:0;right:0;top:calc(var(--altura-menu) + env(safe-area-inset-top,0px));bottom:0;z-index:49;background:#fff;flex-direction:column;gap:0;padding:1rem max(18px,env(safe-area-inset-right,0px)) calc(1.5rem + env(safe-area-inset-bottom,0px)) max(18px,env(safe-area-inset-left,0px));overflow-y:auto;visibility:hidden;opacity:0;transform:translateY(-10px);transition:opacity .7s var(--suavizar),transform .7s var(--suavizar),visibility 0s .7s;font:700 clamp(1.52rem,4.8vw,2.08rem)/1 var(--fonte-titulo);letter-spacing:-.01em}
+  .menu.aberto ul{visibility:visible;opacity:1;transform:none;transition:opacity .7s var(--suavizar),transform .7s var(--suavizar),visibility 0s}
+  .menu ul li{border-bottom:1px solid var(--linha)}
+  .menu ul a:not(.botao){display:block;padding:1.05rem 0}
+  .menu ul a:not(.botao)::after{display:none}
+  .menu ul li.so-celular{display:block;border-bottom:0;padding-top:1.4rem}
+  .menu ul li.so-celular .botao{width:100%;justify-content:center;font:700 1rem var(--fonte-texto)}
+}
+@media(max-width:520px){.menu-orcamento{display:none!important}}
+@media(min-width:521px){.menu ul li.so-celular{display:none!important}}
+@media(max-width:380px){.marca{font-size:1.45rem}.marca svg{width:54px}}
+.hamburguer{border-radius:50%}

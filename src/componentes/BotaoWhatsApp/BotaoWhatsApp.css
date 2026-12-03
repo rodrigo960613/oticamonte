@@ -1,0 +1,4 @@
+/* Estilos do componente BotaoWhatsApp */
+.botao-whatsapp{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;border-radius:999px;box-shadow:0 14px 30px -10px rgba(31,42,60,.45)}
+.botao-whatsapp{transition:opacity 1s var(--suavizar),transform 1s var(--suavizar),visibility 0s}
+.botao-whatsapp.oculto{opacity:0;visibility:hidden;transform:translateY(10px);pointer-events:none;transition:opacity 1s var(--suavizar),transform 1s var(--suavizar),visibility 0s 1s}

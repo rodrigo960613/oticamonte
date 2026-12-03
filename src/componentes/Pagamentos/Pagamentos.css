@@ -1,0 +1,14 @@
+/* Estilos do componente Pagamentos */
+.pagamentos{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--tinta)}
+.forma-pagamento{display:flex;align-items:center;gap:1rem;padding:1rem clamp(.8rem,2vw,1.6rem);border-left:1px solid var(--linha);font:700 1.36rem/1.1 var(--fonte-titulo);min-width:0;transition:background-color 1.53s var(--suavizar)}
+.forma-pagamento:first-child{border-left:0;padding-left:0}
+.forma-pagamento:hover{background:var(--creme)}
+.forma-pagamento svg{width:40px;height:40px;flex:none;color:var(--dourado-escuro)}
+.regras{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(.8rem,2vw,1.6rem);margin-top:1.2rem}
+.regras .regra:nth-child(2){grid-column:span 2}
+.regra{border-left:3px solid var(--dourado);padding-left:1rem;color:var(--cinza);font-size:.98rem}
+.regra b{display:block;font:700 1.24rem/1.15 var(--fonte-titulo);color:var(--tinta);margin-bottom:.25rem}
+@media(max-width:1000px){.pagamentos{grid-template-columns:1fr 1fr}.forma-pagamento:nth-child(3){border-left:0;padding-left:0}.forma-pagamento:nth-child(n+3){border-top:1px solid var(--linha)}}
+@media(max-width:1000px){.regras{grid-template-columns:1fr 1fr}.regras .regra:nth-child(2){grid-column:auto}}
+@media(max-width:700px){.regras{grid-template-columns:1fr}}
+@media(max-width:480px){.pagamentos{grid-template-columns:1fr}.forma-pagamento{border-left:0;padding-left:0;border-top:1px solid var(--linha)}.forma-pagamento:first-child{border-top:0}}

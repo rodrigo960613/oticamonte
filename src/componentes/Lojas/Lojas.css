@@ -1,0 +1,3 @@
+/* Estilos do componente Lojas */
+.lojas-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(.8rem,1.6vw,1.2rem);align-items:stretch}
+@media(max-width:900px){.lojas-grade{grid-template-columns:1fr}}

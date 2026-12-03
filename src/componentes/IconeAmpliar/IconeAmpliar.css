@@ -1,0 +1,4 @@
+/* Estilos do componente IconeAmpliar */
+.icone-ampliar{position:absolute;left:50%;bottom:16px;margin-left:-21px;width:42px;height:42px;border-radius:50%;background:#fff;color:var(--tinta);display:grid;place-items:center;opacity:0;transform:translateY(8px);transition:opacity var(--duracao-hover) var(--suavizar-hover),transform var(--duracao-hover) var(--suavizar-hover);pointer-events:none;box-shadow:0 8px 18px -8px rgba(0,0,0,.45)}
+.icone-ampliar svg{width:20px;height:20px}
+@media(hover:none){.icone-ampliar{opacity:1;transform:none}}

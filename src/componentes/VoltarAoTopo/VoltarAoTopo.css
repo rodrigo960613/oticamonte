@@ -1,0 +1,5 @@
+/* Estilos do componente VoltarAoTopo */
+.voltar-ao-topo{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:40;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--tinta);background:#fff;color:var(--tinta);display:grid;place-items:center;cursor:pointer;box-shadow:0 12px 24px -12px rgba(31,42,60,.5);opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity 1.2s var(--suavizar-hover),transform 1.2s var(--suavizar-hover),visibility 0s 1.2s,background-color var(--duracao-hover) var(--suavizar-hover),border-color var(--duracao-hover) var(--suavizar-hover)}
+.voltar-ao-topo.visivel{opacity:1;visibility:visible;transform:none;transition:opacity 1.2s var(--suavizar-hover),transform 1.2s var(--suavizar-hover),visibility 0s,background-color var(--duracao-hover) var(--suavizar-hover),border-color var(--duracao-hover) var(--suavizar-hover)}
+.voltar-ao-topo:hover{background:var(--dourado);border-color:var(--dourado)}
+.voltar-ao-topo svg{width:22px;height:22px;transform:rotate(90deg)}

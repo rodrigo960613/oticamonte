@@ -1,0 +1,12 @@
+/* Estilos do componente FotoModelo */
+.foto-modelo{position:relative;display:block;padding:0;border:0;aspect-ratio:3/4;border-radius:26px;overflow:hidden;background:var(--creme-2);cursor:zoom-in;box-shadow:0 0 0 1px var(--linha);transition:box-shadow var(--duracao-hover) var(--suavizar-hover),transform var(--duracao-hover) var(--suavizar-hover)}
+.foto-modelo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform var(--duracao-hover) var(--suavizar-hover)}
+.foto-modelo:hover{box-shadow:0 0 0 1px var(--linha),0 26px 40px -26px rgba(31,42,60,.55)}
+.foto-modelo:hover img{transform:scale(1.045)}
+.foto-modelo .icone-ampliar{left:auto;right:12px;top:12px;bottom:auto;margin:0;width:38px;height:38px;opacity:0;transform:translateY(-4px)}
+.foto-modelo:hover .icone-ampliar,.foto-modelo:focus-visible .icone-ampliar{opacity:1;transform:none}
+.foto-modelo:focus-visible{outline:3px solid var(--dourado);outline-offset:3px}
+@media(hover:none){.foto-modelo .icone-ampliar{opacity:.92;transform:none}}
+.foto-modelo.nova{animation:aparecer-foto 1.4s var(--suavizar) both}
+@keyframes aparecer-foto{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:560px){.foto-modelo{border-radius:20px}}
