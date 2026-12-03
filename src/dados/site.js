@@ -34,7 +34,7 @@ export const ITENS_MENU = [
   { id: 'pagamento', rotulo: 'Pagamento' },
   { id: 'garantia', rotulo: 'Garantia' },
   { id: 'perguntas', rotulo: 'Perguntas' },
-  { id: 'lojas', rotulo: 'Lojas' },
+  { id: 'localizacao', rotulo: 'Localização' },
 ]
 
 export const LINKS_RODAPE = [
@@ -44,7 +44,7 @@ export const LINKS_RODAPE = [
   { id: 'pagamento', rotulo: 'Pagamento' },
   { id: 'garantia', rotulo: 'Garantia e reparos' },
   { id: 'perguntas', rotulo: 'Perguntas frequentes' },
-  { id: 'lojas', rotulo: 'Lojas' },
+  { id: 'localizacao', rotulo: 'Localização' },
 ]
 
 // Uma foto por modelo. "grande" é a foto para ampliar e "miniatura" a da grade.

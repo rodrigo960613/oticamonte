@@ -6,7 +6,7 @@ import './Lojas.css'
 
 export default function Lojas() {
   return (
-    <section className="secao" id="lojas">
+    <section className="secao" id="localizacao">
       <div className="container">
         <CabecalhoSecao titulo="Onde nos encontrar" />
         <div className="lojas-grade">
